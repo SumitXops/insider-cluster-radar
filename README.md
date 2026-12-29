@@ -22,9 +22,9 @@
 - Shows charts, a one-year price line and a CSV download
 
 ## Screenshots
-![Signals](assets/signals.png)
-![Charts](assets/charts.png)
-![Data](assets/data.png)
+![Signals](assets/Signals.png)
+![Charts](assets/Charts.png)
+![Data](assets/Data.png)
 
 
 
