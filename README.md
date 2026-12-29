@@ -27,7 +27,10 @@
 
 ## Screenshots
 ![Signals](assets/Signals.png)
+
 ![Charts](assets/Charts.png)
+
+
 ![Data](assets/Data.png)
 
 
