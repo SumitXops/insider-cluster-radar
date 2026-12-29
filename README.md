@@ -9,6 +9,9 @@
 ![SEC EDGAR](https://img.shields.io/badge/Data-SEC%20EDGAR-green)
 
 
+<img src="assets/chart.svg" width="80%" />
+
+
 </div>
 
 ## What it does
@@ -17,6 +20,14 @@
 - Flags clusters where several insiders buy within a set window
 - Scores each cluster from 0 to 100 by insider count and dollar value
 - Shows charts, a one-year price line and a CSV download
+
+## Screenshots
+![Signals](assets/signals.png)
+![Charts](assets/charts.png)
+![Data](assets/data.png)
+
+
+
 
 ## Run it
 ```
