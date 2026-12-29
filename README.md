@@ -43,6 +43,3 @@ streamlit run app.py
 
 ## Tech
 Python, Streamlit, Requests, SEC EDGAR API
-
-## Notes
-Set your own name and email in the User-Agent header in app.py, as the SEC requires.
